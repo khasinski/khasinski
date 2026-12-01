@@ -28,4 +28,6 @@ Ruby developer from Poznań. I make things run where they're not supposed to: ML
 
 ---
 
-[![Sponsor](https://img.shields.io/badge/%E2%99%A5%20Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/khasinski) If my work saves you time, [sponsoring](https://github.com/sponsors/khasinski) keeps the ports and gems going.
+[![Sponsor](https://img.shields.io/badge/%E2%99%A5%20Sponsor-GitHub%20Sponsors-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/khasinski) 
+
+If my work saves you time, [sponsoring](https://github.com/sponsors/khasinski) keeps the ports and gems going.
