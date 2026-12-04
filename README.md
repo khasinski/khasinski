@@ -12,9 +12,7 @@ Ruby developer from Poznań. I make things run where they're not supposed to: ML
 
 ### 🎮 PlayStation decompilation and native ports
 
-- **Rage Racer:** [decomp](https://github.com/khasinski/rage-racer-decomp) → [native PC port](https://github.com/khasinski/rage-racer-pc)
 - **Parasite Eve:** [decomp](https://github.com/khasinski/parasite-eve-decomp) → [native PC port](https://github.com/khasinski/parasite-eve-pc) · [Parasite Eve II PC](https://github.com/khasinski/parasite-eve-ii-pc)
-- **Ridge Racer Type 4:** [decomp](https://github.com/khasinski/ridge-racer-type-4-decomp) → [native PC port](https://github.com/khasinski/ridge-racer-type-4-pc)
 - Work in progress: [Crash Bandicoot](https://github.com/khasinski/crash-bandicoot-decomp), [Resident Evil 2](https://github.com/khasinski/resident-evil-2-pc), [Final Fantasy X (PS2)](https://github.com/khasinski/final-fantasy-x-decomp)
 
 ### 🕹 Ruby in strange places
